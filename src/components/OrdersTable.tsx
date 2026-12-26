@@ -77,11 +77,10 @@ export function OrdersTable({
               key={filter}
               type="button"
               onClick={() => onFilterChange(filter)}
-              className={`rounded-full px-2.5 py-1 text-xs font-medium transition ${
-                statusFilter === filter
+              className={`rounded-full px-2.5 py-1 text-xs font-medium transition ${statusFilter === filter
                   ? 'bg-slate-900 text-white'
                   : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
-              }`}
+                }`}
             >
               {filter}
             </button>
@@ -149,11 +148,10 @@ export function OrdersTable({
                           type="button"
                           onClick={() => onSelectOrder(isSelected ? null : order.id)}
                           title="Filter notifications for this order"
-                          className={`inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-medium ring-1 ring-inset transition ${
-                            isSelected
+                          className={`inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-medium ring-1 ring-inset transition ${isSelected
                               ? 'bg-indigo-600 text-white ring-indigo-600'
                               : 'bg-white text-slate-600 ring-slate-200 hover:bg-slate-100'
-                          }`}
+                            }`}
                         >
                           <Filter className="h-3 w-3" />
                           Events

@@ -111,4 +111,5 @@ export function NotificationsFeed({
       </div>
     </div>
   );
+
 }
